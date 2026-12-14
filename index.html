@@ -108,7 +108,7 @@ nav .links a:hover{color:var(--ink);background:var(--band)}
   <div class="wrap">
     <div class="sec-head">
       <h2>Games</h2>
-      <p>The games I'm working on right now.</p>
+      <p>The games I'm working on right now, and work I've done for clients.</p>
     </div>
     <div id="projects"></div>
   </div>
@@ -262,6 +262,19 @@ const PROJECTS = [
       { type: 'image', src: 'assets/defensetale/shop.webp', caption: 'Shop' },
       { type: 'image', src: 'assets/defensetale/lobby-ruins.webp', caption: 'Ruins area' }
     ]
+  },
+  {
+    name: 'Combat system',
+    status: 'Commission',
+    about: 'Melee combat made for a client\'s Roblox game: fighting crowds of enemies, with stuns, ragdolls and an ultimate meter.',
+    features: [],
+    role: '',
+    media: [
+      { type: 'video', src: 'assets/combat/combat.mp4', poster: 'assets/combat/combat.webp', caption: 'Fighting a crowd' },
+      { type: 'image', src: 'assets/combat/still-7.webp', caption: 'Hits and stuns' },
+      { type: 'image', src: 'assets/combat/still-17.webp', caption: 'Ragdolls' },
+      { type: 'image', src: 'assets/combat/still-26.webp', caption: 'Hit detection' }
+    ]
   }
 ];
 
@@ -356,7 +369,7 @@ document.getElementById('projects').innerHTML = PROJECTS.map((p) => `
       <span class="tag">${esc(p.status)}</span>
       <p>${esc(p.about)}</p>
       ${p.features.length ? `<ul>${p.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
-      <div class="role-line"><b>My role:</b> ${esc(p.role)}</div>
+      ${p.role ? `<div class="role-line"><b>My role:</b> ${esc(p.role)}</div>` : ''}
     </div>
   </article>`).join('');
 
