@@ -242,6 +242,7 @@ const PROJECTS = [
   {
     name: 'Stay Afloat',
     status: 'In development',
+    solo: true,
     about: 'You build a boat piece by piece, then try to stay alive while the whole map floods. There\'s rain, storms, fog, acid rain, and other players trying to sink you.',
     features: [
       'Build your own boat on a grid and save it to a slot',
@@ -309,7 +310,7 @@ const MODELS = [
   { tab: 'Anime', src: 'assets/models/itachi.webp', caption: "Itachi" },
   { tab: 'Anime', src: 'assets/models/anbu.webp', caption: "Masked Itachi" },
   { tab: 'Anime', src: 'assets/models/spaceship.webp', caption: "Spaceship" },
-  { tab: 'Anime', src: 'assets/models/skeleton.webp', caption: "susanoo" },
+  { tab: 'Anime', src: 'assets/models/skeleton.webp', caption: "Susanoo" },
   { tab: 'Sonic', src: 'assets/models/eggman.webp', caption: "Eggman" },
   { tab: 'Sonic', src: 'assets/models/metal-sonic.webp', caption: "Metal Sonic" },
   { tab: 'Sonic', src: 'assets/models/grounder.webp', caption: "Grounder" },
@@ -372,7 +373,7 @@ document.getElementById('projects').innerHTML = PROJECTS.map((p) => `
     </div>
     <div>
       <h3>${esc(p.name)}</h3>
-      <span class="tag">${esc(p.status)}</span>
+      <span class="tag">${esc(p.status)}</span>${p.solo ? ' <span class="tag">Solo project</span>' : ''}
       <p>${esc(p.about)}</p>
       <ul>${p.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
       <div class="role-line"><b>My role:</b> ${esc(p.role)}</div>
