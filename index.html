@@ -238,10 +238,9 @@ const PROJECTS = [
   {
     name: 'Stay Afloat',
     status: 'In development',
-    solo: true,
     about: 'A sandbox game I\'m making, inspired by Whatever Floats Your Boat.',
     features: [],
-    role: 'Game design, system design, UI, testing and optimization',
+    role: 'Solo',
     media: [
       { type: 'video', src: 'assets/stay-afloat/storm.mp4', poster: 'assets/stay-afloat/storm-3.webp', caption: 'Riding out a storm' },
       { type: 'image', src: 'assets/stay-afloat/storm-12.webp', caption: 'Heavy rain at sea' },
@@ -253,7 +252,7 @@ const PROJECTS = [
     status: 'In development',
     about: 'A tower defense game inspired by Undertale.',
     features: [],
-    role: 'Game design, 3D modeling, map building',
+    role: 'Solo',
     media: [
       { type: 'video', src: 'assets/defensetale/gameplay.mp4', poster: 'assets/defensetale/gameplay.webp', caption: 'Lobby, recruiting and upgrades' },
       { type: 'image', src: 'assets/defensetale/still-98.webp', caption: 'Recruiting units' },
@@ -354,7 +353,7 @@ document.getElementById('projects').innerHTML = PROJECTS.map((p) => `
     </div>
     <div>
       <h3>${esc(p.name)}</h3>
-      <span class="tag">${esc(p.status)}</span>${p.solo ? ' <span class="tag">Solo project</span>' : ''}
+      <span class="tag">${esc(p.status)}</span>
       <p>${esc(p.about)}</p>
       ${p.features.length ? `<ul>${p.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
       <div class="role-line"><b>My role:</b> ${esc(p.role)}</div>
