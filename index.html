@@ -157,7 +157,7 @@ nav .links a:hover{color:var(--ink);background:var(--band)}
 </section>
 
 <style>
-.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
 .skill{background:var(--band);border-radius:16px;padding:22px}
 .skill h3{font-size:22px;margin-bottom:8px}
 .skill p{color:var(--mute);margin:0 0 12px;font-size:15px}
@@ -171,11 +171,12 @@ nav .links a:hover{color:var(--ink);background:var(--band)}
   <div class="wrap">
     <div class="sec-head">
       <h2>What I do</h2>
+      <p>I'm basically a generalist. I can do a bit of everything, some things more than others, but these are the main things I do.</p>
     </div>
     <div class="skills" id="skillGrid"></div>
     <div class="how">
       <h3>How I work</h3>
-      <p>I come up with how a game should work and direct how it gets built, and I do the models myself in Blender. Nothing goes in without me testing it, trying to break it, and checking it runs well.</p>
+      <p>I usually work at my own pace, depending on the task. If it's something quick, I'll get it done fast, but I'm not the fastest worker in the world, so some tasks can take me a bit longer than they would take others.</p>
     </div>
   </div>
 </section>
@@ -197,18 +198,13 @@ footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;text-align:ce
     <div class="contact">
       <div class="card">
         <span class="k">Discord</span>
-        <span class="v">YerJY</span>
+        <span class="v">yadre</span>
         <button class="btn" id="copyDiscord" type="button">Copy username</button>
       </div>
       <div class="card">
         <span class="k">Roblox</span>
         <span class="v">@YerJY</span>
         <a class="btn ghost" href="https://www.roblox.com/users/1660932372/profile" target="_blank" rel="noopener">View profile</a>
-      </div>
-      <div class="card">
-        <span class="k">Stay Afloat community</span>
-        <span class="v">Discord server</span>
-        <a class="btn ghost" href="https://discord.gg/ajbUzCktHs" target="_blank" rel="noopener">Join the server</a>
       </div>
     </div>
   </div>
@@ -243,15 +239,8 @@ const PROJECTS = [
     name: 'Stay Afloat',
     status: 'In development',
     solo: true,
-    about: 'You build a boat piece by piece, then try to stay alive while the whole map floods. There\'s rain, storms, fog, acid rain, and other players trying to sink you.',
-    features: [
-      'Build your own boat on a grid and save it to a slot',
-      'Boats float by weight, so a heavy side sits lower unless you balance it',
-      'The water rises every round, floods the island, then drains',
-      'Lightning goes for the boats with the most metal, plus rogue waves, whirlpools and storm surges',
-      'Cannons, guns and swords for fighting other boats, and teams',
-      'A story about the lighthouse that slowly comes together'
-    ],
+    about: 'A sandbox game I\'m making, inspired by Whatever Floats Your Boat.',
+    features: [],
     role: 'Game design, system design, UI, testing and optimization',
     media: [
       { type: 'video', src: 'assets/stay-afloat/storm.mp4', poster: 'assets/stay-afloat/storm-3.webp', caption: 'Riding out a storm' },
@@ -262,14 +251,8 @@ const PROJECTS = [
   {
     name: 'DefenseTale',
     status: 'In development',
-    about: 'A tower defense game inspired by Undertale. Every character is a low-poly model I made, and each one shows up as both an enemy and a tower, with its own walk and idle animation.',
-    features: [
-      'Recruit units area by area, starting in the Ruins and Snowdin',
-      'The same characters show up as enemies and as towers',
-      'A skill tree for upgrades',
-      'A lobby where players meet up before a match',
-      'Maps like Highway, a wrecked post-apocalyptic road'
-    ],
+    about: 'A tower defense game inspired by Undertale.',
+    features: [],
     role: 'Game design, 3D modeling, map building',
     media: [
       { type: 'video', src: 'assets/defensetale/gameplay.mp4', poster: 'assets/defensetale/gameplay.webp', caption: 'Lobby, recruiting and upgrades' },
@@ -306,7 +289,7 @@ const MODELS = [
   { tab: 'Medieval', src: 'assets/models/bandit.webp', caption: "Bandit" },
   { tab: 'Medieval', src: 'assets/models/armor-sculpt.webp', caption: "Armored knight" },
   { tab: 'Medieval', src: 'assets/models/wagons.webp', caption: "Covered wagons" },
-  { tab: 'Anime', src: 'assets/models/ninja-squad.webp', caption: "Ninja squad" },
+  { tab: 'Anime', src: 'assets/models/ninja-squad.webp', caption: "Minato" },
   { tab: 'Anime', src: 'assets/models/itachi.webp', caption: "Itachi" },
   { tab: 'Anime', src: 'assets/models/anbu.webp', caption: "Masked Itachi" },
   { tab: 'Anime', src: 'assets/models/spaceship.webp', caption: "Spaceship" },
@@ -329,25 +312,23 @@ const MODELS = [
 const ANIMATIONS = [
   { type: 'video', src: 'assets/animations/shop.mp4', poster: 'assets/animations/shop.webp', caption: 'Summoning in DefenseTale' },
   { type: 'video', src: 'assets/animations/froggit.mp4', poster: 'assets/animations/froggit.webp', caption: 'Froggit hop' },
-  { type: 'video', src: 'assets/animations/whimsun.mp4', poster: 'assets/animations/whimsun.webp', caption: 'Whimsun flutter' },
-  { type: 'video', src: 'assets/animations/loox.mp4', poster: 'assets/animations/loox.webp', caption: 'Loox idle' },
-  { type: 'video', src: 'assets/animations/loox-2.mp4', poster: 'assets/animations/loox-2.webp', caption: 'Loox turning around' },
+  { type: 'video', src: 'assets/animations/whimsun.mp4', poster: 'assets/animations/whimsun.webp', caption: 'Whimsun flying' },
+  { type: 'video', src: 'assets/animations/loox.mp4', poster: 'assets/animations/loox.webp', caption: 'Loox walking' },
+  { type: 'video', src: 'assets/animations/loox-2.mp4', poster: 'assets/animations/loox-2.webp', caption: 'Loox idle' },
   { type: 'video', src: 'assets/animations/anim-6.mp4', poster: 'assets/animations/anim-6.webp', caption: 'Opening a chest' },
   { type: 'video', src: 'assets/animations/anim-7.mp4', poster: 'assets/animations/anim-7.webp', caption: 'Drawing a sword' },
-  { type: 'video', src: 'assets/animations/anim-3.mp4', poster: 'assets/animations/anim-3.webp', caption: 'Table slam' },
-  { type: 'video', src: 'assets/animations/anim-4.mp4', poster: 'assets/animations/anim-4.webp', caption: 'Table pound' },
-  { type: 'video', src: 'assets/animations/anim-5.mp4', poster: 'assets/animations/anim-5.webp', caption: 'Cheer' },
-  { type: 'video', src: 'assets/animations/anim-2.mp4', poster: 'assets/animations/anim-2.webp', caption: 'Angry walk' },
-  { type: 'video', src: 'assets/animations/anim-8.mp4', poster: 'assets/animations/anim-8.webp', caption: 'Walking with a sword' }
+  { type: 'video', src: 'assets/animations/anim-3.mp4', poster: 'assets/animations/anim-3.webp', caption: 'Showing wares' },
+  { type: 'video', src: 'assets/animations/anim-4.mp4', poster: 'assets/animations/anim-4.webp', caption: 'Waving' },
+  { type: 'video', src: 'assets/animations/anim-5.mp4', poster: 'assets/animations/anim-5.webp', caption: 'Dancing' },
+  { type: 'video', src: 'assets/animations/anim-2.mp4', poster: 'assets/animations/anim-2.webp', caption: 'Sprinting' },
+  { type: 'video', src: 'assets/animations/anim-8.mp4', poster: 'assets/animations/anim-8.webp', caption: 'Idling' }
 ];
 
 const SKILLS = [
-  { name: 'Game design', text: 'Figuring out what makes a round fun, how players progress, and keeping it fair.', tags: ['Systems design', 'Balancing', 'Lore and story'] },
-  { name: '3D modeling', text: 'Low-poly, stylized models that look good and stay light.', tags: ['Blender', 'Low-poly', 'Props', 'Characters'] },
-  { name: 'Maps and worlds', text: 'Building maps around the gameplay first, then making them look good.', tags: ['Blender', 'Geometry Nodes', 'Roblox Studio'] },
-  { name: 'Animation', text: 'Character animations that make a game feel alive, from idles and walks to attacks.', tags: ['Character animation', 'Walk cycles', 'Combat'] },
-  { name: 'UI design', text: 'Menus, HUDs and icons that all look like they belong to the same game.', tags: ['UI layout', 'Icons', 'Roblox UI'] },
-  { name: 'Testing and optimization', text: 'Finding exploits before players do, and spotting where a game is doing more work than it needs to.', tags: ['Exploit testing', 'Performance', 'Luau review'] }
+  { name: '3D modeling', text: 'Low-poly, stylized models that look good and stay light.' },
+  { name: 'Map design', text: 'Building optimized, clean maps and their props.' },
+  { name: 'Animation', text: 'Optimized, realistic animations.' },
+  { name: 'UI design', text: 'Simple UI designs.' }
 ];
 // ===== END OF CONTENT =====
 
@@ -375,7 +356,7 @@ document.getElementById('projects').innerHTML = PROJECTS.map((p) => `
       <h3>${esc(p.name)}</h3>
       <span class="tag">${esc(p.status)}</span>${p.solo ? ' <span class="tag">Solo project</span>' : ''}
       <p>${esc(p.about)}</p>
-      <ul>${p.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
+      ${p.features.length ? `<ul>${p.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
       <div class="role-line"><b>My role:</b> ${esc(p.role)}</div>
     </div>
   </article>`).join('');
@@ -393,7 +374,7 @@ document.getElementById('modelGrid').addEventListener('click', (e) => {
 });
 document.getElementById('animGrid').innerHTML = ANIMATIONS.map(tile).join('');
 document.getElementById('skillGrid').innerHTML = SKILLS.map((s) => `
-  <div class="skill"><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p><div class="chips">${s.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</div></div>`).join('');
+  <div class="skill"><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p></div>`).join('');
 
 // Hide the placeholder once a picture or clip loads
 for (const el of document.querySelectorAll('.media img, .media video')) {
@@ -436,7 +417,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 document.getElementById('copyDiscord').addEventListener('click', async (e) => {
-  try { await navigator.clipboard.writeText('YerJY'); e.target.textContent = 'Copied'; } catch { e.target.textContent = 'Username: YerJY'; }
+  try { await navigator.clipboard.writeText('yadre'); e.target.textContent = 'Copied'; } catch { e.target.textContent = 'Username: yadre'; }
 });
 document.getElementById('year').textContent = new Date().getFullYear();
 }
